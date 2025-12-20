@@ -52,4 +52,10 @@ public class ProductsPage {
             }
         }
     }
+
+    //Api
+    public String getFirstProductName() {
+        return products.get(0)
+        .findElement(org.openqa.selenium.By.className("inventory_item_name")).getText();
+    }
 }

@@ -8,7 +8,6 @@ import utils.DriverFactory;
 import utils.WaitUtils;
 import utils.TestDataProvider;
 
-
 public class LoginTests {
 
     @BeforeMethod
