@@ -23,11 +23,12 @@ pipeline {
 
     post {
         always {
-            archiveArtifacts artifacts: 'screenshots/**/*.png', fingerprint: true
-            archiveArtifacts artifacts: 'target/surefire-reports/**', fingerprint: true
+            // This prevents the build from failing when there are no failures (and thus no screenshots)
+            archiveArtifacts artifacts: 'target/surefire-reports/**, screenshots/**/*.png',
+            allowEmptyArchive: true
         }
-        failure {
-            echo 'Tests failed. Check screenshots.'
+        success {
+            echo 'All tests passed successfully!'
         }
     }
 }
