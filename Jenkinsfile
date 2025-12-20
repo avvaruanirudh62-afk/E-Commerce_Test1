@@ -11,7 +11,7 @@ pipeline {
         stage('Checkout Code') {
             steps {
                 git branch: 'main',
-                        url: 'https://github.com/avvaruanirudh62-afk/E-Commerce_Test1#'
+                        url: 'https://github.com/avvaruanirudh62-afk/E-Commerce_Test1'
             }
         }
 
