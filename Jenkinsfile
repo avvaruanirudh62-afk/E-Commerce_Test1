@@ -16,7 +16,7 @@ pipeline {
 
         stage('Run Tests') {
             steps {
-                sh 'mvn clean test'
+                bat "mvn test -DsuiteXmlFile=src/test/resources/testng.xml"
             }
         }
     }
